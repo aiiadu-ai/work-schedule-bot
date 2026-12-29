@@ -1,0 +1,15 @@
+[Unit]
+Description=Work schedule Telegram bot
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=%h/work-schedule-bot
+ExecStart=%h/work-schedule-bot/.venv/bin/python bot.py
+Restart=always
+RestartSec=10
+Environment=PYTHONUNBUFFERED=1
+
+[Install]
+WantedBy=default.target

@@ -1,0 +1,32 @@
+# secrets and private config
+.env
+.env.*
+!.env.example
+config.json
+phrases.local.json
+
+# schedule files and their copies
+*.xlsx
+*.xlsm
+*.xls
+*.ods
+*.csv
+
+# logs
+*.log
+logs/
+
+# local notes, tests, backups
+CLAUDE.md
+test-output/
+code-backup-*/
+*.bak*
+
+# local service unit (the repo ships an example)
+*.service
+!work-schedule-bot.service
+
+# python
+.venv/
+__pycache__/
+*.pyc

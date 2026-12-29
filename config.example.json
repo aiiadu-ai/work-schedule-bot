@@ -1,0 +1,8 @@
+{
+  "remote_folder": "onedrive:path/to/folder",
+  "file_pattern": "schedule *.xlsx",
+  "sheet_names": [
+    "alex"
+  ],
+  "recipient_name": "Alex"
+}
